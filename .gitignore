@@ -1,0 +1,23 @@
+# ROS 2 build artifacts
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# YOLO/Ultralytics training outputs
+runs/
+*.pt
+*.onnx
+*.engine
+
+# Local datasets downloaded from Roboflow
+datasets/
+roboflow.zip
+
+# Local environment files
+.env
+

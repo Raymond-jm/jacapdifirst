@@ -3,6 +3,9 @@ import marshal
 import types
 import os
 import time
+import cv2
+
+cv2.destroyAllWindows = lambda: None
 
 real_path = os.path.dirname(os.path.realpath(__file__))
 pyc = open((real_path)+'/data_collection_func_lib.cpython-310.pyc', 'rb').read()
@@ -12,7 +15,7 @@ exec(code, module.__dict__)
 
 def main():
     DATA_PATH= os.path.dirname(real_path) + '/camera_perception_pkg/camera_perception_pkg/lib/Collected_Datasets' 
-    CAMERA_NUM = 0
+    CAMERA_NUM = 2
     SERIAL_PORT = "/dev/ttyACM0"
     MAX_STEERING = 7  # 사용자 정의 최대 조향 단계
 
